@@ -1,1 +1,8 @@
-# TEBII-Lab6
+# TEBII-Lab6-Verificación de la descarga de un desfibrilador monofásico mediante simulación
+En la presente experiencia se verificó, mediante simulación en LTspice, la energía que entrega un desfibrilador externo monofásico de onda senoidal amortiguada, con el fin de determinar el voltaje de carga adecuado y analizar cómo influyen la impedancia del paciente y el estado de los componentes internos. El equipo se modeló como un circuito RLC serie con C1 = 37 µF, L1 = 50 mH y Rint = 10 Ω, cuya descarga se inició al cerrar el interruptor S1 en t = 1 ms, y las magnitudes se obtuvieron con un análisis transitorio de 0 a 40 ms y mediciones automáticas de la corriente pico, la duración del pulso y la energía entregada sobre la carga. Al calcular el voltaje de carga suponiendo que toda la energía almacenada llega a la carga de 50 Ω, la energía entregada quedó 16.7 % por debajo de la seleccionada en todas las energías, por lo que no se cumplió el criterio de ±15 %, mientras que al corregir el voltaje por la pérdida en Rint (3602 V para 200 J) el error se redujo a −0.02 %. Con ese voltaje, al variar RL de 25 a 175 Ω la corriente pico bajó de 54.76 a 17.63 A y la energía subió de 171.4 a 227.0 J, desapareciendo la fase de corriente inversa entre 50 y 75 Ω, en concordancia con el valor teórico de 63.5 Ω. Finalmente, en la verificación de tres equipos, el equipo 1 resultó apto (200.0 J), el equipo 2 apto con seguimiento (180.0 J, −10 %) por una disminución del 10 % en la capacidad de C1, y el equipo 3 quedó fuera de servicio (160.0 J, −20 %) debido a una resistencia interna adicional de 15 Ω.
+
+# Integrantes
+- Tito Fernandez, Dante Adrian           23190133
+- Lázaro Canales, Jair Renato            23190377
+- Arroyo Ramos, Rosbeth Nayelhy          23190114
+- Sotomayor Villanueva Genny Solangch    23190393
